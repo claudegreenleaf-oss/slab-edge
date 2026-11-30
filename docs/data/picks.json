@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T19:52:57.629303+00:00",
- "checked": 2575,
+ "updated": "2026-11-30T20:23:36.093937+00:00",
+ "checked": 2583,
  "rejected": {
-  "cannot clear the bar": 1504,
-  "no exact product match": 749,
-  "thin market (0 sales)": 136,
+  "cannot clear the bar": 1510,
+  "no exact product match": 753,
+  "thin market (0 sales)": 138,
   "qualified grade": 29,
-  "margin too small": 41,
+  "margin too small": 38,
   "sources disagree": 25,
   "thin market (1 sales)": 33,
   "falling price": 14,
-  "thin market (5 sales)": 8,
+  "thin market (5 sales)": 7,
   "thin market (3 sales)": 11,
   "thin market (2 sales)": 19,
   "thin market (4 sales)": 6
