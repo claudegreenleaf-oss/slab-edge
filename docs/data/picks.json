@@ -1,20 +1,16 @@
 {
- "updated": "2026-12-15T22:56:46.919472+00:00",
- "checked": 2517,
+ "updated": "2026-12-15T23:32:35.925192+00:00",
+ "checked": 166,
  "rejected": {
-  "cannot clear the bar": 1482,
-  "no exact product match": 740,
-  "thin market (0 sales)": 135,
-  "thin market (1 sales)": 25,
-  "thin market (2 sales)": 22,
-  "qualified grade": 24,
-  "margin too small": 51,
-  "thin market (5 sales)": 12,
-  "thin market (4 sales)": 6,
-  "falling price": 11,
-  "thin market (3 sales)": 9
+  "cannot clear the bar": 160,
+  "no exact product match": 2,
+  "thin market (0 sales)": 1,
+  "thin market (1 sales)": 1,
+  "thin market (2 sales)": 1
  },
- "errors": [],
+ "errors": [
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2020+Score+Gold+Zone+454+Brandon+Aiyuk+Chronicles+Rookie+RC+26%2F50&type=prices"
+ ],
  "picks": [],
  "rules": {
   "window_days": 60,
