@@ -1,15 +1,11 @@
 {
- "updated": "2026-12-16T00:05:42.423644+00:00",
- "checked": 168,
+ "updated": "2026-12-16T00:38:49.120846+00:00",
+ "checked": 30,
  "rejected": {
-  "cannot clear the bar": 162,
-  "no exact product match": 2,
-  "thin market (0 sales)": 1,
-  "thin market (1 sales)": 1,
-  "thin market (2 sales)": 1
+  "cannot clear the bar": 29
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2020+Score+Gold+Zone+454+Brandon+Aiyuk+Chronicles+Rookie+RC+26%2F50&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Select+Zebra+Prizm+Die-Cut+Kingsley+Enagbare+ROOKIE+%23138&type=prices"
  ],
  "picks": [],
  "rules": {
