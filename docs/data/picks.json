@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T23:13:25.269321+00:00",
- "checked": 627,
+ "updated": "2026-12-16T23:46:45.174103+00:00",
+ "checked": 391,
  "rejected": {
-  "cannot clear the bar": 544,
-  "no exact product match": 65,
-  "thin market (0 sales)": 9,
+  "cannot clear the bar": 353,
+  "no exact product match": 26,
+  "thin market (0 sales)": 5,
   "thin market (1 sales)": 1,
-  "thin market (2 sales)": 2,
-  "qualified grade": 2,
+  "thin market (2 sales)": 1,
+  "qualified grade": 1,
   "margin too small": 1,
   "thin market (5 sales)": 1,
   "thin market (4 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+National+Treasures+Michael+Penix+Jr.+ROOKIE+PATCH+%2F99+%23215&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Panini+National+Treasures+Framed+Fabric+Drake+Maye+PATCH+%2F49+%23DME&type=prices"
  ],
  "picks": [],
  "rules": {
