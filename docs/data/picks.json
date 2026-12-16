@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T20:00:15.046597+00:00",
- "checked": 621,
+ "updated": "2026-12-16T20:33:30.071477+00:00",
+ "checked": 595,
  "rejected": {
-  "cannot clear the bar": 528,
-  "no exact product match": 74,
-  "thin market (0 sales)": 10,
+  "cannot clear the bar": 511,
+  "no exact product match": 66,
+  "thin market (0 sales)": 9,
   "thin market (1 sales)": 1,
   "thin market (2 sales)": 2,
   "qualified grade": 2,
@@ -13,7 +13,7 @@
   "thin market (4 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2021+Panini+Mosaic+Genesis+DeVonta+Smith+ROOKIE+%23305&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+National+Treasures+Michael+Penix+Jr.+ROOKIE+PATCH+%2F99+%23215&type=prices"
  ],
  "picks": [],
  "rules": {
