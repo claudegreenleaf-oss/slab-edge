@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T17:42:37.588402+00:00",
- "checked": 897,
+ "updated": "2026-12-16T18:20:25.341798+00:00",
+ "checked": 878,
  "rejected": {
-  "cannot clear the bar": 697,
-  "no exact product match": 146,
-  "thin market (0 sales)": 35,
+  "cannot clear the bar": 686,
+  "no exact product match": 143,
+  "thin market (0 sales)": 31,
   "thin market (1 sales)": 3,
   "thin market (2 sales)": 3,
   "qualified grade": 4,
-  "margin too small": 3,
+  "margin too small": 2,
   "thin market (5 sales)": 1,
   "thin market (4 sales)": 1,
   "falling price": 3
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Panini+Prizm+White+Ashton+Jeanty+ROOKIE+%2F35+%23315&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Select+Field+Level+Silver+Prizm+Jaxson+Dart+ROOKIE+%23493&type=prices"
  ],
  "picks": [],
  "rules": {
