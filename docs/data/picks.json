@@ -1,20 +1,19 @@
 {
- "updated": "2026-12-16T18:53:42.973004+00:00",
- "checked": 734,
+ "updated": "2026-12-16T19:27:00.118634+00:00",
+ "checked": 625,
  "rejected": {
-  "cannot clear the bar": 599,
-  "no exact product match": 103,
-  "thin market (0 sales)": 20,
+  "cannot clear the bar": 532,
+  "no exact product match": 74,
+  "thin market (0 sales)": 10,
   "thin market (1 sales)": 1,
-  "thin market (2 sales)": 3,
-  "qualified grade": 3,
+  "thin market (2 sales)": 2,
+  "qualified grade": 2,
   "margin too small": 1,
   "thin market (5 sales)": 1,
-  "thin market (4 sales)": 1,
-  "falling price": 1
+  "thin market (4 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Select+Field+Level+Silver+Prizm+Jaxson+Dart+ROOKIE+%23493&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2021+Panini+Mosaic+Genesis+DeVonta+Smith+ROOKIE+%23305&type=prices"
  ],
  "picks": [],
  "rules": {
