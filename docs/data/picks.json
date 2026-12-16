@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-16T18:20:25.341798+00:00",
- "checked": 878,
+ "updated": "2026-12-16T18:53:42.973004+00:00",
+ "checked": 734,
  "rejected": {
-  "cannot clear the bar": 686,
-  "no exact product match": 143,
-  "thin market (0 sales)": 31,
-  "thin market (1 sales)": 3,
+  "cannot clear the bar": 599,
+  "no exact product match": 103,
+  "thin market (0 sales)": 20,
+  "thin market (1 sales)": 1,
   "thin market (2 sales)": 3,
-  "qualified grade": 4,
-  "margin too small": 2,
+  "qualified grade": 3,
+  "margin too small": 1,
   "thin market (5 sales)": 1,
   "thin market (4 sales)": 1,
-  "falling price": 3
+  "falling price": 1
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Select+Field+Level+Silver+Prizm+Jaxson+Dart+ROOKIE+%23493&type=prices"
