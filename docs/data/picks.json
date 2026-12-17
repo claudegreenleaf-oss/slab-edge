@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T16:19:50.841921+00:00",
- "checked": 5,
+ "updated": "2026-12-17T16:52:54.840118+00:00",
+ "checked": 6,
  "rejected": {
-  "cannot clear the bar": 4
+  "cannot clear the bar": 5
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2016+Donruss+Optic+Orange+Derek+Carr+%2F199+%2374&type=prices"
