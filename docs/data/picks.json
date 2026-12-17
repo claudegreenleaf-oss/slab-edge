@@ -1,19 +1,12 @@
 {
- "updated": "2026-12-17T01:59:47.823645+00:00",
- "checked": 399,
+ "updated": "2026-12-17T02:33:03.045605+00:00",
+ "checked": 49,
  "rejected": {
-  "cannot clear the bar": 360,
-  "no exact product match": 26,
-  "thin market (0 sales)": 6,
-  "thin market (1 sales)": 1,
-  "thin market (2 sales)": 1,
-  "qualified grade": 1,
-  "margin too small": 1,
-  "thin market (5 sales)": 1,
-  "thin market (4 sales)": 1
+  "cannot clear the bar": 46,
+  "no exact product match": 2
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2025+Panini+National+Treasures+Framed+Fabric+Drake+Maye+PATCH+%2F49+%23DME&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Mosaic+NFL+Debut+Drake+Maye+ROOKIE+%23273&type=prices"
  ],
  "picks": [],
  "rules": {
