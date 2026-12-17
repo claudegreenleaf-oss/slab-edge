@@ -1,12 +1,15 @@
 {
- "updated": "2026-12-17T18:32:10.063902+00:00",
- "checked": 44,
+ "updated": "2026-12-17T20:05:18.313586+00:00",
+ "checked": 183,
  "rejected": {
-  "cannot clear the bar": 41,
-  "no exact product match": 2
+  "cannot clear the bar": 172,
+  "no exact product match": 6,
+  "thin market (0 sales)": 2,
+  "thin market (2 sales)": 1,
+  "thin market (5 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Mosaic+NFL+Debut+Drake+Maye+ROOKIE+%23273&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Select+Patrick+Mahomes+II+%23388+Suite+Blue+Prizm+57%2F99+Chiefs&type=prices"
  ],
  "picks": [],
  "rules": {
