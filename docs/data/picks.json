@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-17T03:39:13.821503+00:00",
- "checked": 49,
+ "updated": "2026-12-17T04:12:19.113534+00:00",
+ "checked": 5,
  "rejected": {
-  "cannot clear the bar": 46,
-  "no exact product match": 2
+  "cannot clear the bar": 4
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Mosaic+NFL+Debut+Drake+Maye+ROOKIE+%23273&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2016+Donruss+Optic+Orange+Derek+Carr+%2F199+%2374&type=prices"
  ],
  "picks": [],
  "rules": {
