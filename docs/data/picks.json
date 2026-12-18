@@ -1,14 +1,11 @@
 {
- "updated": "2026-12-17T23:47:59.325955+00:00",
- "checked": 181,
+ "updated": "2026-12-18T00:51:07.786847+00:00",
+ "checked": 8,
  "rejected": {
-  "cannot clear the bar": 171,
-  "no exact product match": 6,
-  "thin market (0 sales)": 2,
-  "thin market (5 sales)": 1
+  "cannot clear the bar": 7
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Select+Patrick+Mahomes+II+%23388+Suite+Blue+Prizm+57%2F99+Chiefs&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2023+Panini+Phoenix+Contours+Puka+Nacua+ROOKIE+%23CON-13&type=prices"
  ],
  "picks": [],
  "rules": {
