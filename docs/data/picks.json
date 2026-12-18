@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-18T16:51:12.308286+00:00",
- "checked": 28,
+ "updated": "2026-12-18T17:24:17.085409+00:00",
+ "checked": 140,
  "rejected": {
-  "cannot clear the bar": 26,
-  "no exact product match": 1
+  "cannot clear the bar": 134,
+  "no exact product match": 3,
+  "thin market (0 sales)": 2
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Wild+Card+Matte+Whatnot+Hobby+Box+Exclusive+Frank+Gore+Sr.+AUTO+%23WWAFG&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Panini+Illusions+Illusionists+Drake+London+ROOKIE+AUTO+%2F75+%23I16&type=prices"
  ],
  "picks": [],
  "rules": {
