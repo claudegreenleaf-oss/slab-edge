@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-18T06:55:22.325216+00:00",
- "checked": 198,
+ "updated": "2026-12-18T07:28:29.089323+00:00",
+ "checked": 100,
  "rejected": {
-  "cannot clear the bar": 189,
-  "no exact product match": 5,
-  "thin market (0 sales)": 2,
-  "thin market (5 sales)": 1
+  "cannot clear the bar": 96,
+  "no exact product match": 2,
+  "thin market (0 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Panini+Illusions+Illusionists+Drake+London+ROOKIE+AUTO+%2F75+%23I16&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2023+Select+Premier+Disco+Prizm+Anthony+Richardson+%23117&type=prices"
  ],
  "picks": [],
  "rules": {
