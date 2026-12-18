@@ -1,11 +1,14 @@
 {
- "updated": "2026-12-18T01:24:12.297675+00:00",
- "checked": 9,
+ "updated": "2026-12-18T01:57:16.352415+00:00",
+ "checked": 184,
  "rejected": {
-  "cannot clear the bar": 8
+  "cannot clear the bar": 175,
+  "no exact product match": 5,
+  "thin market (0 sales)": 2,
+  "thin market (5 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2023+Panini+Phoenix+Contours+Puka+Nacua+ROOKIE+%23CON-13&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=Ladd+Mcconkey+2024+Panini+Mosaic+Showtime+Signatures+Purple+%23SSLMY+7%2F49&type=prices"
  ],
  "picks": [],
  "rules": {
