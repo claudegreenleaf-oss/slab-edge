@@ -1,14 +1,12 @@
 {
- "updated": "2026-12-18T13:32:44.054607+00:00",
- "checked": 206,
+ "updated": "2026-12-18T14:05:50.812983+00:00",
+ "checked": 26,
  "rejected": {
-  "cannot clear the bar": 197,
-  "no exact product match": 5,
-  "thin market (0 sales)": 2,
-  "thin market (5 sales)": 1
+  "cannot clear the bar": 24,
+  "no exact product match": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=Ladd+Mcconkey+2024+Panini+Mosaic+Showtime+Signatures+Purple+%23SSLMY+7%2F49&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Wild+Card+Matte+Whatnot+Hobby+Box+Exclusive+Frank+Gore+Sr.+AUTO+%23WWAFG&type=prices"
  ],
  "picks": [],
  "rules": {
