@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-18T19:36:52.498649+00:00",
- "checked": 156,
+ "updated": "2026-12-18T20:09:59.231227+00:00",
+ "checked": 157,
  "rejected": {
   "cannot clear the bar": 147,
   "no exact product match": 5,
   "thin market (0 sales)": 2,
-  "thin market (5 sales)": 1
+  "thin market (5 sales)": 1,
+  "qualified grade": 1
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=Ladd+Mcconkey+2024+Panini+Mosaic+Showtime+Signatures+Purple+%23SSLMY+7%2F49&type=prices"
