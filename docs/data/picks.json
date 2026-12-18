@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T04:09:49.352215+00:00",
- "checked": 204,
+ "updated": "2026-12-18T04:42:55.830882+00:00",
+ "checked": 202,
  "rejected": {
-  "cannot clear the bar": 195,
+  "cannot clear the bar": 193,
   "no exact product match": 5,
   "thin market (0 sales)": 2,
   "thin market (5 sales)": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=Ladd+Mcconkey+2024+Panini+Mosaic+Showtime+Signatures+Purple+%23SSLMY+7%2F49&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Panini+Illusions+Illusionists+Drake+London+ROOKIE+AUTO+%2F75+%23I16&type=prices"
  ],
  "picks": [],
  "rules": {
