@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-19T03:47:27.079736+00:00",
- "checked": 115,
+ "updated": "2026-12-19T04:20:33.309065+00:00",
+ "checked": 113,
  "rejected": {
-  "cannot clear the bar": 108,
+  "cannot clear the bar": 107,
   "no exact product match": 3,
-  "thin market (0 sales)": 2,
-  "qualified grade": 1
+  "thin market (0 sales)": 2
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2019+Select+Draft+Selections+Prizm+White+Mecole+Hardman+Jr.+RC+PATCH+%2F75+%23DS-12&type=prices"
