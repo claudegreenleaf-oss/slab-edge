@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T07:22:50.271207+00:00",
- "checked": 102,
+ "updated": "2026-12-20T07:55:56.815125+00:00",
+ "checked": 90,
  "rejected": {
-  "cannot clear the bar": 96,
+  "cannot clear the bar": 84,
   "no exact product match": 3,
   "thin market (0 sales)": 2
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2019+Select+Draft+Selections+Prizm+White+Mecole+Hardman+Jr.+RC+PATCH+%2F75+%23DS-12&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2024+Panini+Mosaic+In+Focus+Signatures+Red+Brian+Thomas+Jr.+ROOKIE+AUTO+%2F199+%23IF-BTJ&type=prices"
  ],
  "picks": [],
  "rules": {
