@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-21T18:01:57.084837+00:00",
- "checked": 150,
+ "updated": "2026-12-21T18:35:03.017863+00:00",
+ "checked": 32,
  "rejected": {
-  "cannot clear the bar": 144,
-  "no exact product match": 3,
-  "thin market (0 sales)": 2
+  "cannot clear the bar": 29,
+  "no exact product match": 2
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2019+Select+Draft+Selections+Prizm+White+Mecole+Hardman+Jr.+RC+PATCH+%2F75+%23DS-12&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2020+Panini+Mosaic+Jerry+Jeudy+%23267+Genesis+RC&type=prices"
  ],
  "picks": [],
  "rules": {
