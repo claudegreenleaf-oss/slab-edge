@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-22T22:34:29.069598+00:00",
- "checked": 129,
+ "updated": "2026-12-22T23:07:36.332599+00:00",
+ "checked": 27,
  "rejected": {
-  "cannot clear the bar": 125,
-  "no exact product match": 2,
-  "thin market (0 sales)": 1
+  "cannot clear the bar": 25,
+  "no exact product match": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=Marvin+Harrison+Jr.+%23CAEMH+2024+Topps+Chrome+Chrome+All-Etch&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2023+Panini+Select+D.+Thompson-Robinson+%23134+Silver+Prizm&type=prices"
  ],
  "picks": [],
  "rules": {
