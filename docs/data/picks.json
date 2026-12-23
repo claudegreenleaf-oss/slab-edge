@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T00:13:44.869261+00:00",
- "checked": 31,
+ "updated": "2026-12-23T00:46:48.786658+00:00",
+ "checked": 29,
  "rejected": {
-  "cannot clear the bar": 29,
+  "cannot clear the bar": 27,
   "no exact product match": 1
  },
  "errors": [
