@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T00:07:53.363054+00:00",
- "checked": 13,
+ "updated": "2026-12-25T00:40:57.554743+00:00",
+ "checked": 2,
  "rejected": {
-  "cannot clear the bar": 12
+  "cannot clear the bar": 1
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=1984+Fleer+Stickers+Rickey+Henderson+%2353&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Panini+Obsidian+Unbreakable+Electric+Etch+Red+Erik+Ezukanma+ROOKIE+PATCH+%2F10+%23UMEEZ&type=prices"
  ],
  "picks": [],
  "rules": {
