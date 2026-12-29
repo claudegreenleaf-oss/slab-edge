@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T14:19:20.318822+00:00",
- "checked": 22,
+ "updated": "2026-12-29T14:52:24.565412+00:00",
+ "checked": 21,
  "rejected": {
-  "cannot clear the bar": 21
+  "cannot clear the bar": 20
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=1984+Fleer+Stickers+Rickey+Henderson+%2353&type=prices"
