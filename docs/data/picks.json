@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T14:01:41.917382+00:00",
- "checked": 10,
+ "updated": "2026-12-30T14:34:47.244593+00:00",
+ "checked": 11,
  "rejected": {
-  "cannot clear the bar": 9
+  "cannot clear the bar": 10
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2021+Select+Red+Prizm+Jaylen+Waddle+ROOKIE+%2F99+%2348&type=prices"
