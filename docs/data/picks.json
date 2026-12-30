@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T02:26:57.259541+00:00",
- "checked": 25,
+ "updated": "2026-12-30T03:00:01.328803+00:00",
+ "checked": 10,
  "rejected": {
-  "cannot clear the bar": 24
+  "cannot clear the bar": 9
  },
  "errors": [
-  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=1984+Fleer+Stickers+Rickey+Henderson+%2353&type=prices"
+  "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2021+Select+Red+Prizm+Jaylen+Waddle+ROOKIE+%2F99+%2348&type=prices"
  ],
  "picks": [],
  "rules": {
