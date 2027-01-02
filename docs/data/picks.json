@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T13:07:49.099098+00:00",
- "checked": 31,
+ "updated": "2027-01-02T13:40:53.350620+00:00",
+ "checked": 33,
  "rejected": {
-  "cannot clear the bar": 30
+  "cannot clear the bar": 32
  },
  "errors": [
   "www.sportscardspro.com refused https://www.sportscardspro.com/search-products?q=2022+Panini+Prizm+Jerome+Ford+ROOKIE+%23346&type=prices"
